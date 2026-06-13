@@ -293,13 +293,3 @@ Thời gian chạy thử nghiệm thực tế:
 - Thay Bluetooth bằng ESP32/Wi-Fi để giám sát dữ liệu trực quan hơn.
 - Mở rộng thành mô hình robot vận chuyển hàng hoặc AGV thu nhỏ.
 
-## Mục tiêu học tập
-
-Thông qua dự án, nhóm rèn luyện các kỹ năng quan trọng trong hệ thống nhúng:
-
-- Cấu hình GPIO, Timer, PWM và UART trên STM32.
-- Đọc và xử lý tín hiệu cảm biến.
-- Điều khiển động cơ DC bằng driver cầu H.
-- Thiết kế thuật toán điều khiển PD.
-- Debug hệ thống qua Bluetooth/UART.
-- Kiểm thử, hiệu chỉnh và đánh giá mô hình robot thực tế.
